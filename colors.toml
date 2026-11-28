@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-11-27 — Ribbons of gray and gold
+# image-of-the-day — 2026-11-28 — Bridges through time
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)
+# Image: Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)
 
 mode = "dark"
 
-accent = "#8d77c0"
-selection = "#281c1a"
-muted = "#645c59"
+accent = "#9d89dc"
+selection = "#2b1a1a"
+muted = "#726a68"
 
 # Backgrounds
-background = "#100300"
-dark_background = "#0c0200"
-darker_background = "#090200"
-lighter_background = "#281c1a"
+background = "#130100"
+dark_background = "#0e0100"
+darker_background = "#0a0100"
+lighter_background = "#2b1a1a"
 
 # Foregrounds
-foreground = "#edc7a4"
-dark_foreground = "#7e6552"
-light_foreground = "#ccaa8b"
-bright_foreground = "#edc7a4"
+foreground = "#fcc96e"
+dark_foreground = "#886537"
+light_foreground = "#d9ab5e"
+bright_foreground = "#fcc96e"
 
 # Normal colors
-red = "#b86457"
-yellow = "#ecb762"
-orange = "#c37c71"
-green = "#be883b"
-cyan = "#f7d15c"
-blue = "#8d77c0"
-magenta = "#a368ad"
-brown = "#815148"
+red = "#c46560"
+yellow = "#ffe06f"
+orange = "#cd7d78"
+green = "#fdce71"
+cyan = "#ffe605"
+blue = "#9d89dc"
+magenta = "#856bc5"
+brown = "#844f4c"
 
 # Bright colors
-bright_red = "#e58673"
-bright_yellow = "#ffc005"
-bright_green = "#e6ac48"
-bright_cyan = "#ffde05"
-bright_blue = "#b499f4"
-bright_magenta = "#ce87de"
+bright_red = "#f2867f"
+bright_yellow = "#ffea05"
+bright_green = "#ffd80e"
+bright_cyan = "#ffee05"
+bright_blue = "#c5aaff"
+bright_magenta = "#ad8afc"
