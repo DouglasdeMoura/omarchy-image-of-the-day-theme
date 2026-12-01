@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-11-29 — Skimming the sea
+# image-of-the-day — 2026-11-30 — Skye's sliding landscape
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)
+# Image: The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)
 
 mode = "dark"
 
-accent = "#4d88b9"
-selection = "#1b2132"
-muted = "#606269"
+accent = "#ae715d"
+selection = "#1e211d"
+muted = "#5e615b"
 
 # Backgrounds
-background = "#02081b"
-dark_background = "#020614"
-darker_background = "#01040f"
-lighter_background = "#1b2132"
+background = "#050804"
+dark_background = "#040603"
+darker_background = "#030402"
+lighter_background = "#1e211d"
 
 # Foregrounds
-foreground = "#fadb68"
-dark_foreground = "#7e7242"
-light_foreground = "#d5bb5c"
-bright_foreground = "#fadb68"
+foreground = "#f8e2ce"
+dark_foreground = "#7e7569"
+light_foreground = "#d4c1b0"
+bright_foreground = "#f8e2ce"
 
 # Normal colors
-red = "#8c94cf"
-yellow = "#79ffff"
-orange = "#9ea5d6"
-green = "#65d6ee"
-cyan = "#66edff"
-blue = "#4d88b9"
-magenta = "#86aff8"
-brown = "#5e6383"
+red = "#b79064"
+yellow = "#fff19e"
+orange = "#c2a17c"
+green = "#d4c680"
+cyan = "#dce387"
+blue = "#ae715d"
+magenta = "#e09d71"
+brown = "#76624b"
 
 # Bright colors
-bright_red = "#9ea9f1"
-bright_yellow = "#2dffff"
-bright_green = "#4cf1ff"
-bright_cyan = "#4fffff"
-bright_blue = "#549edb"
-bright_magenta = "#8fc4ff"
+bright_red = "#d3a36c"
+bright_yellow = "#ffef84"
+bright_green = "#efdc7f"
+bright_cyan = "#f3fb87"
+bright_blue = "#cc826a"
+bright_magenta = "#ffae74"
