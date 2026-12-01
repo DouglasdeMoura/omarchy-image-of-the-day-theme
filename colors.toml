@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-11-30 — Skye's sliding landscape
+# image-of-the-day — 2026-12-01 — Home of the emperors
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)
+# Image: Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)
 
-mode = "dark"
+mode = "light"
 
-accent = "#ae715d"
-selection = "#1e211d"
-muted = "#5e615b"
+accent = "#526590"
+selection = "#c8cacb"
+muted = "#777e81"
 
 # Backgrounds
-background = "#050804"
-dark_background = "#040603"
-darker_background = "#030402"
-lighter_background = "#1e211d"
+background = "#ebeeef"
+dark_background = "#dfe2e3"
+darker_background = "#c1c3c4"
+lighter_background = "#d8dbdc"
 
 # Foregrounds
-foreground = "#f8e2ce"
-dark_foreground = "#7e7569"
-light_foreground = "#d4c1b0"
-bright_foreground = "#f8e2ce"
+foreground = "#09080b"
+dark_foreground = "#7a7b7d"
+light_foreground = "#201f22"
+bright_foreground = "#09080b"
 
 # Normal colors
-red = "#b79064"
-yellow = "#fff19e"
-orange = "#c2a17c"
-green = "#d4c680"
-cyan = "#dce387"
-blue = "#ae715d"
-magenta = "#e09d71"
-brown = "#76624b"
+red = "#7a6014"
+yellow = "#796100"
+orange = "#8d7737"
+green = "#746622"
+cyan = "#506796"
+blue = "#526590"
+magenta = "#7e5a7f"
+brown = "#534621"
 
 # Bright colors
-bright_red = "#d3a36c"
-bright_yellow = "#ffef84"
-bright_green = "#efdc7f"
-bright_cyan = "#f3fb87"
-bright_blue = "#cc826a"
-bright_magenta = "#ffae74"
+bright_red = "#7c6614"
+bright_yellow = "#7b6700"
+bright_green = "#756a22"
+bright_cyan = "#4766b8"
+bright_blue = "#4e68b1"
+bright_magenta = "#8a598e"
