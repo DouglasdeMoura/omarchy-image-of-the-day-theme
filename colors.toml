@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-02 — Dawn over Valletta
+# image-of-the-day — 2026-12-03 — Rooted in history
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: The historic city of Valletta, Malta (© RudyBalasko/Getty Images)
+# Image: Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)
 
 mode = "dark"
 
-accent = "#a1a2fb"
-selection = "#2c1a1a"
-muted = "#726968"
+accent = "#6e8a61"
+selection = "#1b1a1a"
+muted = "#605e57"
 
 # Backgrounds
-background = "#140000"
-dark_background = "#0f0000"
-darker_background = "#0b0000"
-lighter_background = "#2c1a1a"
+background = "#020100"
+dark_background = "#020100"
+darker_background = "#010100"
+lighter_background = "#1b1a1a"
 
 # Foregrounds
-foreground = "#fee9c1"
-dark_foreground = "#897460"
-light_foreground = "#dbc6a4"
-bright_foreground = "#fee9c1"
+foreground = "#d2cdd0"
+dark_foreground = "#6a6768"
+light_foreground = "#b3aeb1"
+bright_foreground = "#d2cdd0"
 
 # Normal colors
-red = "#c25f3f"
-yellow = "#fcdf60"
-orange = "#ca785e"
-green = "#ffc100"
-cyan = "#836ccb"
-blue = "#a1a2fb"
-magenta = "#a268b7"
-brown = "#874e3c"
+red = "#ab906d"
+yellow = "#fff0b1"
+orange = "#b8a183"
+green = "#cac48e"
+cyan = "#d4e19d"
+blue = "#6e8a61"
+magenta = "#d0a07a"
+brown = "#70624f"
 
 # Bright colors
-bright_red = "#ee8159"
-bright_yellow = "#ffeb05"
-bright_green = "#ffc805"
-bright_cyan = "#aa8bff"
-bright_blue = "#c5c1ff"
-bright_magenta = "#cd87ea"
+bright_red = "#c6a478"
+bright_yellow = "#fff3a3"
+bright_green = "#e2da95"
+bright_cyan = "#e9f8a5"
+bright_blue = "#7fa06f"
+bright_magenta = "#f0b282"
