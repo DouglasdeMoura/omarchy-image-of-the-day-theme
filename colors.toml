@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-03 — Rooted in history
+# image-of-the-day — 2026-12-04 — A lasting spot in the wild
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)
+# Image: Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)
 
 mode = "dark"
 
-accent = "#6e8a61"
-selection = "#1b1a1a"
-muted = "#605e57"
+accent = "#b96e62"
+selection = "#35231a"
+muted = "#726c67"
 
 # Backgrounds
-background = "#020100"
-dark_background = "#020100"
-darker_background = "#010100"
-lighter_background = "#1b1a1a"
+background = "#1e0b01"
+dark_background = "#160801"
+darker_background = "#100601"
+lighter_background = "#34231a"
 
 # Foregrounds
-foreground = "#d2cdd0"
-dark_foreground = "#6a6768"
-light_foreground = "#b3aeb1"
-bright_foreground = "#d2cdd0"
+foreground = "#f2c13f"
+dark_foreground = "#886620"
+light_foreground = "#d2a636"
+bright_foreground = "#f2c13f"
 
 # Normal colors
-red = "#ab906d"
-yellow = "#fff0b1"
-orange = "#b8a183"
-green = "#cac48e"
-cyan = "#d4e19d"
-blue = "#6e8a61"
-magenta = "#d0a07a"
-brown = "#70624f"
+red = "#c28f61"
+yellow = "#ffee8f"
+orange = "#cba079"
+green = "#e2c572"
+cyan = "#ede371"
+blue = "#b96e62"
+magenta = "#ef9971"
+brown = "#7c6148"
 
 # Bright colors
-bright_red = "#c6a478"
-bright_yellow = "#fff3a3"
-bright_green = "#e2da95"
-bright_cyan = "#e9f8a5"
-bright_blue = "#7fa06f"
-bright_magenta = "#f0b282"
+bright_red = "#e1a166"
+bright_yellow = "#ffe869"
+bright_green = "#ffda6a"
+bright_cyan = "#fff762"
+bright_blue = "#d97e6e"
+bright_magenta = "#ffa772"
