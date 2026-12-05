@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-04 — A lasting spot in the wild
+# image-of-the-day — 2026-12-05 — Life along the water's edge
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)
+# Image: Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)
 
 mode = "dark"
 
-accent = "#b96e62"
-selection = "#35231a"
-muted = "#726c67"
+accent = "#787ace"
+selection = "#221f1a"
+muted = "#605f58"
 
 # Backgrounds
-background = "#1e0b01"
-dark_background = "#160801"
-darker_background = "#100601"
-lighter_background = "#34231a"
+background = "#090600"
+dark_background = "#070400"
+darker_background = "#050300"
+lighter_background = "#221f1a"
 
 # Foregrounds
-foreground = "#f2c13f"
-dark_foreground = "#886620"
-light_foreground = "#d2a636"
-bright_foreground = "#f2c13f"
+foreground = "#eadcf9"
+dark_foreground = "#7a717c"
+light_foreground = "#c8bcd4"
+bright_foreground = "#eadcf9"
 
 # Normal colors
-red = "#c28f61"
-yellow = "#ffee8f"
-orange = "#cba079"
-green = "#e2c572"
-cyan = "#ede371"
-blue = "#b96e62"
-magenta = "#ef9971"
-brown = "#7c6148"
+red = "#b97946"
+yellow = "#838838"
+orange = "#c18e65"
+green = "#888148"
+cyan = "#7a76cb"
+blue = "#787ace"
+magenta = "#c194d0"
+brown = "#76553c"
 
 # Bright colors
-bright_red = "#e1a166"
-bright_yellow = "#ffe869"
-bright_green = "#ffda6a"
-bright_cyan = "#fff762"
-bright_blue = "#d97e6e"
-bright_magenta = "#ffa772"
+bright_red = "#e29e5c"
+bright_yellow = "#a7af41"
+bright_green = "#aca65b"
+bright_cyan = "#a097ff"
+bright_blue = "#9d9bff"
+bright_magenta = "#ebb6ff"
