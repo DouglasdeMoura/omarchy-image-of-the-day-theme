@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-05 — Life along the water's edge
+# image-of-the-day — 2026-12-06 — Storybook panorama
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)
+# Image: Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
 
 mode = "dark"
 
-accent = "#787ace"
-selection = "#221f1a"
-muted = "#605f58"
+accent = "#5979ba"
+selection = "#2b1a1a"
+muted = "#726a68"
 
 # Backgrounds
-background = "#090600"
-dark_background = "#070400"
-darker_background = "#050300"
-lighter_background = "#221f1a"
+background = "#130100"
+dark_background = "#0e0100"
+darker_background = "#0a0100"
+lighter_background = "#2b1a1a"
 
 # Foregrounds
-foreground = "#eadcf9"
-dark_foreground = "#7a717c"
-light_foreground = "#c8bcd4"
-bright_foreground = "#eadcf9"
+foreground = "#dbd2ad"
+dark_foreground = "#776a56"
+light_foreground = "#bdb393"
+bright_foreground = "#dbd2ad"
 
 # Normal colors
-red = "#b97946"
-yellow = "#838838"
-orange = "#c18e65"
-green = "#888148"
-cyan = "#7a76cb"
-blue = "#787ace"
-magenta = "#c194d0"
-brown = "#76553c"
+red = "#b36b44"
+yellow = "#ffbd02"
+orange = "#bd8363"
+green = "#d6cd7f"
+cyan = "#4698c1"
+blue = "#5979ba"
+magenta = "#537bbd"
+brown = "#7a543e"
 
 # Bright colors
-bright_red = "#e29e5c"
-bright_yellow = "#a7af41"
-bright_green = "#aca65b"
-bright_cyan = "#a097ff"
-bright_blue = "#9d9bff"
-bright_magenta = "#ebb6ff"
+bright_red = "#dc8f5d"
+bright_yellow = "#ffc405"
+bright_green = "#e7db50"
+bright_cyan = "#66bdf1"
+bright_blue = "#7b9bef"
+bright_magenta = "#759df1"
