@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-06 — Storybook panorama
+# image-of-the-day — 2026-12-07 — A day of infamy
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
+# Image: American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)
 
 mode = "dark"
 
-accent = "#5979ba"
-selection = "#2b1a1a"
-muted = "#726a68"
+accent = "#6d7cbb"
+selection = "#1b1d35"
+muted = "#5e5f67"
 
 # Backgrounds
-background = "#130100"
-dark_background = "#0e0100"
-darker_background = "#0a0100"
-lighter_background = "#2b1a1a"
+background = "#02041f"
+dark_background = "#020317"
+darker_background = "#010211"
+lighter_background = "#1b1d35"
 
 # Foregrounds
-foreground = "#dbd2ad"
-dark_foreground = "#776a56"
-light_foreground = "#bdb393"
-bright_foreground = "#dbd2ad"
+foreground = "#e8edf5"
+dark_foreground = "#75788a"
+light_foreground = "#c6cad5"
+bright_foreground = "#e8edf5"
 
 # Normal colors
-red = "#b36b44"
-yellow = "#ffbd02"
-orange = "#bd8363"
-green = "#d6cd7f"
-cyan = "#4698c1"
-blue = "#5979ba"
-magenta = "#537bbd"
-brown = "#7a543e"
+red = "#a288c2"
+yellow = "#93fdff"
+orange = "#b09acb"
+green = "#80cbff"
+cyan = "#9bdcff"
+blue = "#6d7cbb"
+magenta = "#aaa0f1"
+brown = "#6b5d7c"
 
 # Bright colors
-bright_red = "#dc8f5d"
-bright_yellow = "#ffc405"
-bright_green = "#e7db50"
-bright_cyan = "#66bdf1"
-bright_blue = "#7b9bef"
-bright_magenta = "#759df1"
+bright_red = "#bb9be1"
+bright_yellow = "#74ffff"
+bright_green = "#7de3ff"
+bright_cyan = "#a1f3ff"
+bright_blue = "#7e8fdc"
+bright_magenta = "#c0b3ff"
