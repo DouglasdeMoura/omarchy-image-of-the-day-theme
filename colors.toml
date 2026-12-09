@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-07 — A day of infamy
+# image-of-the-day — 2026-12-08 — Dance of the Northern Lights
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)
+# Image: Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)
 
 mode = "dark"
 
-accent = "#6d7cbb"
-selection = "#1b1d35"
-muted = "#5e5f67"
+accent = "#378fae"
+selection = "#1a2130"
+muted = "#5e6268"
 
 # Backgrounds
-background = "#02041f"
-dark_background = "#020317"
-darker_background = "#010211"
-lighter_background = "#1b1d35"
+background = "#000819"
+dark_background = "#000613"
+darker_background = "#00040e"
+lighter_background = "#1a2130"
 
 # Foregrounds
-foreground = "#e8edf5"
-dark_foreground = "#75788a"
-light_foreground = "#c6cad5"
-bright_foreground = "#e8edf5"
+foreground = "#eff6f2"
+dark_foreground = "#787f86"
+light_foreground = "#cbd2d1"
+bright_foreground = "#eff6f2"
 
 # Normal colors
-red = "#a288c2"
-yellow = "#93fdff"
-orange = "#b09acb"
-green = "#80cbff"
-cyan = "#9bdcff"
-blue = "#6d7cbb"
-magenta = "#aaa0f1"
-brown = "#6b5d7c"
+red = "#789bca"
+yellow = "#8cfffd"
+orange = "#8daad2"
+green = "#6dd9d5"
+cyan = "#5df2ff"
+blue = "#378fae"
+magenta = "#6ab7ec"
+brown = "#546680"
 
 # Bright colors
-bright_red = "#bb9be1"
-bright_yellow = "#74ffff"
-bright_green = "#7de3ff"
-bright_cyan = "#a1f3ff"
-bright_blue = "#7e8fdc"
-bright_magenta = "#c0b3ff"
+bright_red = "#85b1ec"
+bright_yellow = "#60ffff"
+bright_green = "#5df4f0"
+bright_cyan = "#38ffff"
+bright_blue = "#36a6cb"
+bright_magenta = "#68cfff"
