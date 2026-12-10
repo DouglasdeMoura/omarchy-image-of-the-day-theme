@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-09 — The golden glow of history
+# image-of-the-day — 2026-12-10 — Breath of the wild
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)
+# Image: Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)
 
 mode = "dark"
 
-accent = "#607ad7"
-selection = "#291b1a"
-muted = "#726b67"
+accent = "#b56d57"
+selection = "#23201a"
+muted = "#62615a"
 
 # Backgrounds
-background = "#110200"
-dark_background = "#0d0200"
-darker_background = "#090100"
-lighter_background = "#291b1a"
+background = "#0b0700"
+dark_background = "#080500"
+darker_background = "#060400"
+lighter_background = "#23201a"
 
 # Foregrounds
-foreground = "#fbd600"
-dark_foreground = "#866c00"
-light_foreground = "#d8b600"
-bright_foreground = "#fbd600"
+foreground = "#fdb600"
+dark_foreground = "#845e00"
+light_foreground = "#d99c00"
+bright_foreground = "#fdb600"
 
 # Normal colors
-red = "#bc6c52"
-yellow = "#f2cb00"
-orange = "#c6836d"
-green = "#e5b300"
-cyan = "#8ea5ff"
-blue = "#607ad7"
-magenta = "#777fdb"
-brown = "#7d5143"
+red = "#bb8e5a"
+yellow = "#ffef8b"
+orange = "#c59f73"
+green = "#d7c570"
+cyan = "#dee473"
+blue = "#b56d57"
+magenta = "#e89964"
+brown = "#796145"
 
 # Bright colors
-bright_red = "#e98e6b"
-bright_yellow = "#ffd405"
-bright_green = "#ffcd05"
-bright_cyan = "#b0c5ff"
-bright_blue = "#839bff"
-bright_magenta = "#9ca0ff"
+bright_red = "#d9a05e"
+bright_yellow = "#ffee67"
+bright_green = "#f3db68"
+bright_cyan = "#f5fc6b"
+bright_blue = "#d47c61"
+bright_magenta = "#ffa863"
