@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-08 — Dance of the Northern Lights
+# image-of-the-day — 2026-12-09 — The golden glow of history
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)
+# Image: Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)
 
 mode = "dark"
 
-accent = "#378fae"
-selection = "#1a2130"
-muted = "#5e6268"
+accent = "#607ad7"
+selection = "#291b1a"
+muted = "#726b67"
 
 # Backgrounds
-background = "#000819"
-dark_background = "#000613"
-darker_background = "#00040e"
-lighter_background = "#1a2130"
+background = "#110200"
+dark_background = "#0d0200"
+darker_background = "#090100"
+lighter_background = "#291b1a"
 
 # Foregrounds
-foreground = "#eff6f2"
-dark_foreground = "#787f86"
-light_foreground = "#cbd2d1"
-bright_foreground = "#eff6f2"
+foreground = "#fbd600"
+dark_foreground = "#866c00"
+light_foreground = "#d8b600"
+bright_foreground = "#fbd600"
 
 # Normal colors
-red = "#789bca"
-yellow = "#8cfffd"
-orange = "#8daad2"
-green = "#6dd9d5"
-cyan = "#5df2ff"
-blue = "#378fae"
-magenta = "#6ab7ec"
-brown = "#546680"
+red = "#bc6c52"
+yellow = "#f2cb00"
+orange = "#c6836d"
+green = "#e5b300"
+cyan = "#8ea5ff"
+blue = "#607ad7"
+magenta = "#777fdb"
+brown = "#7d5143"
 
 # Bright colors
-bright_red = "#85b1ec"
-bright_yellow = "#60ffff"
-bright_green = "#5df4f0"
-bright_cyan = "#38ffff"
-bright_blue = "#36a6cb"
-bright_magenta = "#68cfff"
+bright_red = "#e98e6b"
+bright_yellow = "#ffd405"
+bright_green = "#ffcd05"
+bright_cyan = "#b0c5ff"
+bright_blue = "#839bff"
+bright_magenta = "#9ca0ff"
