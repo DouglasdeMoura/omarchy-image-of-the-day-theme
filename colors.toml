@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-10 — Breath of the wild
+# image-of-the-day — 2026-12-11 — Celebrating nature's giants
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)
+# Image: Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)
 
 mode = "dark"
 
-accent = "#b56d57"
-selection = "#23201a"
-muted = "#62615a"
+accent = "#6e7eb2"
+selection = "#1e2540"
+muted = "#6a6d73"
 
 # Backgrounds
-background = "#0b0700"
-dark_background = "#080500"
-darker_background = "#060400"
-lighter_background = "#23201a"
+background = "#050d2b"
+dark_background = "#040a20"
+darker_background = "#030718"
+lighter_background = "#1e2540"
 
 # Foregrounds
-foreground = "#fdb600"
-dark_foreground = "#845e00"
-light_foreground = "#d99c00"
-bright_foreground = "#fdb600"
+foreground = "#dcbd7b"
+dark_foreground = "#706553"
+light_foreground = "#bca36f"
+bright_foreground = "#dcbd7b"
 
 # Normal colors
-red = "#bb8e5a"
-yellow = "#ffef8b"
-orange = "#c59f73"
-green = "#d7c570"
-cyan = "#dee473"
-blue = "#b56d57"
-magenta = "#e89964"
-brown = "#796145"
+red = "#ad7263"
+yellow = "#e6d595"
+orange = "#ba887b"
+green = "#c3b07a"
+cyan = "#707bb8"
+blue = "#6e7eb2"
+magenta = "#7a83b9"
+brown = "#7a5950"
 
 # Bright colors
-bright_red = "#d9a05e"
-bright_yellow = "#ffee67"
-bright_green = "#f3db68"
-bright_cyan = "#f5fc6b"
-bright_blue = "#d47c61"
-bright_magenta = "#ffa863"
+bright_red = "#d79482"
+bright_yellow = "#f9e271"
+bright_green = "#e3d189"
+bright_cyan = "#949eea"
+bright_blue = "#92a1e3"
+bright_magenta = "#9fa6ea"
