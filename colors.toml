@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-12 — Hailing a holiday favorite
+# image-of-the-day — 2026-12-13 — Small but sturdy
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Poinsettia plant (© egiadone/Getty Images)
+# Image: Icelandic horses at sunset (© Jude Limage/Getty Images)
 
 mode = "dark"
 
-accent = "#aa6b94"
-selection = "#27241e"
-muted = "#6a6860"
+accent = "#6e819f"
+selection = "#1a1e2d"
+muted = "#696c72"
 
 # Backgrounds
-background = "#0f0c05"
-dark_background = "#0b0904"
-darker_background = "#080703"
-lighter_background = "#27241e"
+background = "#010516"
+dark_background = "#010410"
+darker_background = "#01030c"
+lighter_background = "#1a1e2d"
 
 # Foregrounds
-foreground = "#f0d0d3"
-dark_foreground = "#806e6c"
-light_foreground = "#ceb3b4"
-bright_foreground = "#f0d0d3"
+foreground = "#f2eed3"
+dark_foreground = "#7a7a74"
+light_foreground = "#cecbb7"
+bright_foreground = "#f2eed3"
 
 # Normal colors
-red = "#c9828a"
-yellow = "#ffd4be"
-orange = "#d1959c"
-green = "#ffae91"
-cyan = "#ffbfff"
-blue = "#aa6b94"
-magenta = "#e98fb1"
-brown = "#7f595e"
+red = "#ebc09d"
+yellow = "#fbe8b3"
+orange = "#eecaac"
+green = "#937d5b"
+cyan = "#adc9f2"
+blue = "#6e819f"
+magenta = "#95abc8"
+brown = "#917967"
 
 # Bright colors
-bright_red = "#e9929c"
-bright_yellow = "#ffcbaf"
-bright_green = "#ffbc96"
-bright_cyan = "#ffceff"
-bright_blue = "#c77aad"
-bright_magenta = "#ff9cc8"
+bright_red = "#ffc686"
+bright_yellow = "#ffeb89"
+bright_green = "#b9a176"
+bright_cyan = "#add4ff"
+bright_blue = "#90a5cc"
+bright_magenta = "#b9cff4"
