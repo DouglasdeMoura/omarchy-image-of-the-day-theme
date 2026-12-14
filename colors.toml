@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-13 — Small but sturdy
+# image-of-the-day — 2026-12-14 — Birdwatchers assemble!
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Icelandic horses at sunset (© Jude Limage/Getty Images)
+# Image: Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)
 
-mode = "dark"
+mode = "light"
 
-accent = "#6e819f"
-selection = "#1a1e2d"
-muted = "#696c72"
+accent = "#784352"
+selection = "#beb3b3"
+muted = "#6e6766"
 
 # Backgrounds
-background = "#010516"
-dark_background = "#010410"
-darker_background = "#01030c"
-lighter_background = "#1a1e2d"
+background = "#e0d3d2"
+dark_background = "#d5c8c8"
+darker_background = "#b8adac"
+lighter_background = "#cec2c1"
 
 # Foregrounds
-foreground = "#f2eed3"
-dark_foreground = "#7a7a74"
-light_foreground = "#cecbb7"
-bright_foreground = "#f2eed3"
+foreground = "#2e1006"
+dark_foreground = "#87726c"
+light_foreground = "#40241a"
+bright_foreground = "#2e1006"
 
 # Normal colors
-red = "#ebc09d"
-yellow = "#fbe8b3"
-orange = "#eecaac"
-green = "#937d5b"
-cyan = "#adc9f2"
-blue = "#6e819f"
-magenta = "#95abc8"
-brown = "#917967"
+red = "#603429"
+yellow = "#130000"
+orange = "#785249"
+green = "#361100"
+cyan = "#220100"
+blue = "#784352"
+magenta = "#53181f"
+brown = "#47302b"
 
 # Bright colors
-bright_red = "#ffc686"
-bright_yellow = "#ffeb89"
-bright_green = "#b9a176"
-bright_cyan = "#add4ff"
-bright_blue = "#90a5cc"
-bright_magenta = "#b9cff4"
+bright_red = "#511d12"
+bright_yellow = "#2f0000"
+bright_green = "#290000"
+bright_cyan = "#290000"
+bright_blue = "#672b3f"
+bright_magenta = "#440009"
