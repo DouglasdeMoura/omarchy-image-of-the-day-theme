@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-14 — Birdwatchers assemble!
+# image-of-the-day — 2026-12-15 — Aglow in the Black Forest
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)
+# Image: Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)
 
-mode = "light"
+mode = "dark"
 
-accent = "#784352"
-selection = "#beb3b3"
-muted = "#6e6766"
+accent = "#4b77e2"
+selection = "#221b2a"
+muted = "#6d6970"
 
 # Backgrounds
-background = "#e0d3d2"
-dark_background = "#d5c8c8"
-darker_background = "#b8adac"
-lighter_background = "#cec2c1"
+background = "#090212"
+dark_background = "#07020e"
+darker_background = "#05010a"
+lighter_background = "#221b2a"
 
 # Foregrounds
-foreground = "#2e1006"
-dark_foreground = "#87726c"
-light_foreground = "#40241a"
-bright_foreground = "#2e1006"
+foreground = "#f4dbc2"
+dark_foreground = "#7e6e6a"
+light_foreground = "#d1baa8"
+bright_foreground = "#f4dbc2"
 
 # Normal colors
-red = "#603429"
-yellow = "#130000"
-orange = "#785249"
-green = "#361100"
-cyan = "#220100"
-blue = "#784352"
-magenta = "#53181f"
-brown = "#47302b"
+red = "#cb5c4e"
+yellow = "#ffbc53"
+orange = "#d37569"
+green = "#e88e00"
+cyan = "#5290ff"
+blue = "#4b77e2"
+magenta = "#ac5ab4"
+brown = "#884a42"
 
 # Bright colors
-bright_red = "#511d12"
-bright_yellow = "#2f0000"
-bright_green = "#290000"
-bright_cyan = "#290000"
-bright_blue = "#672b3f"
-bright_magenta = "#440009"
+bright_red = "#fa7c6a"
+bright_yellow = "#ffc305"
+bright_green = "#ffb205"
+bright_cyan = "#74b1ff"
+bright_blue = "#6d98ff"
+bright_magenta = "#d877e7"
