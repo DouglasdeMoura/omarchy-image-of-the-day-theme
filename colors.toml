@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-15 — Aglow in the Black Forest
+# image-of-the-day — 2026-12-16 — Snow and alpenglow
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)
+# Image: Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)
 
 mode = "dark"
 
-accent = "#4b77e2"
-selection = "#221b2a"
-muted = "#6d6970"
+accent = "#7287c0"
+selection = "#1a1d2e"
+muted = "#686b71"
 
 # Backgrounds
-background = "#090212"
-dark_background = "#07020e"
-darker_background = "#05010a"
-lighter_background = "#221b2a"
+background = "#010417"
+dark_background = "#010311"
+darker_background = "#01020d"
+lighter_background = "#1a1d2e"
 
 # Foregrounds
-foreground = "#f4dbc2"
-dark_foreground = "#7e6e6a"
-light_foreground = "#d1baa8"
-bright_foreground = "#f4dbc2"
+foreground = "#e5e0e1"
+dark_foreground = "#73727c"
+light_foreground = "#c3bfc3"
+bright_foreground = "#e5e0e1"
 
 # Normal colors
-red = "#cb5c4e"
-yellow = "#ffbc53"
-orange = "#d37569"
-green = "#e88e00"
-cyan = "#5290ff"
-blue = "#4b77e2"
-magenta = "#ac5ab4"
-brown = "#884a42"
+red = "#ce6b58"
+yellow = "#ffcca9"
+orange = "#d68272"
+green = "#f4936f"
+cyan = "#81a0d7"
+blue = "#7287c0"
+magenta = "#a06692"
+brown = "#834e44"
 
 # Bright colors
-bright_red = "#fa7c6a"
-bright_yellow = "#ffc305"
-bright_green = "#ffb205"
-bright_cyan = "#74b1ff"
-bright_blue = "#6d98ff"
-bright_magenta = "#d877e7"
+bright_red = "#fd8d74"
+bright_yellow = "#ffd192"
+bright_green = "#ffb081"
+bright_cyan = "#a5c4ff"
+bright_blue = "#96abf2"
+bright_magenta = "#cb87be"
