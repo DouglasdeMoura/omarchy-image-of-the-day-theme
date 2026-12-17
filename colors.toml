@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-16 — Snow and alpenglow
+# image-of-the-day — 2026-12-17 — Taking the scenic route
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)
+# Image: First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)
 
-mode = "dark"
+mode = "light"
 
-accent = "#7287c0"
-selection = "#1a1d2e"
-muted = "#686b71"
+accent = "#486176"
+selection = "#c4c5c9"
+muted = "#76787e"
 
 # Backgrounds
-background = "#010417"
-dark_background = "#010311"
-darker_background = "#01020d"
-lighter_background = "#1a1d2e"
+background = "#e6e8ec"
+dark_background = "#dadce0"
+darker_background = "#bdbec2"
+lighter_background = "#d4d5d9"
 
 # Foregrounds
-foreground = "#e5e0e1"
-dark_foreground = "#73727c"
-light_foreground = "#c3bfc3"
-bright_foreground = "#e5e0e1"
+foreground = "#2a2d39"
+dark_foreground = "#888a92"
+light_foreground = "#3d404b"
+bright_foreground = "#2a2d39"
 
 # Normal colors
-red = "#ce6b58"
-yellow = "#ffcca9"
-orange = "#d68272"
-green = "#f4936f"
-cyan = "#81a0d7"
-blue = "#7287c0"
-magenta = "#a06692"
-brown = "#834e44"
+red = "#434960"
+yellow = "#00090d"
+orange = "#5f6477"
+green = "#002a30"
+cyan = "#001827"
+blue = "#486176"
+magenta = "#253852"
+brown = "#383b46"
 
 # Bright colors
-bright_red = "#fd8d74"
-bright_yellow = "#ffd192"
-bright_green = "#ffb081"
-bright_cyan = "#a5c4ff"
-bright_blue = "#96abf2"
-bright_magenta = "#cb87be"
+bright_red = "#303651"
+bright_yellow = "#00151b"
+bright_green = "#001a22"
+bright_cyan = "#001325"
+bright_blue = "#2f4e66"
+bright_magenta = "#102545"
