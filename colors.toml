@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-17 — Taking the scenic route
+# image-of-the-day — 2026-12-18 — The glow of inspiration
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)
+# Image: Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)
 
-mode = "light"
+mode = "dark"
 
-accent = "#486176"
-selection = "#c4c5c9"
-muted = "#76787e"
+accent = "#718ada"
+selection = "#1e1d28"
+muted = "#6a6a71"
 
 # Backgrounds
-background = "#e6e8ec"
-dark_background = "#dadce0"
-darker_background = "#bdbec2"
-lighter_background = "#d4d5d9"
+background = "#050410"
+dark_background = "#04030c"
+darker_background = "#030209"
+lighter_background = "#1e1d28"
 
 # Foregrounds
-foreground = "#2a2d39"
-dark_foreground = "#888a92"
-light_foreground = "#3d404b"
-bright_foreground = "#2a2d39"
+foreground = "#eeebd7"
+dark_foreground = "#7a7874"
+light_foreground = "#cbc8b9"
+bright_foreground = "#eeebd7"
 
 # Normal colors
-red = "#434960"
-yellow = "#00090d"
-orange = "#5f6477"
-green = "#002a30"
-cyan = "#001827"
-blue = "#486176"
-magenta = "#253852"
-brown = "#383b46"
+red = "#c96c50"
+yellow = "#ffdc03"
+orange = "#d1836b"
+green = "#fcdf72"
+cyan = "#86a1f2"
+blue = "#718ada"
+magenta = "#8770cc"
+brown = "#804f40"
 
 # Bright colors
-bright_red = "#303651"
-bright_yellow = "#00151b"
-bright_green = "#001a22"
-bright_cyan = "#001325"
-bright_blue = "#2f4e66"
-bright_magenta = "#102545"
+bright_red = "#f78f69"
+bright_yellow = "#ffe705"
+bright_green = "#ffea05"
+bright_cyan = "#aac4ff"
+bright_blue = "#95adff"
+bright_magenta = "#af90ff"
