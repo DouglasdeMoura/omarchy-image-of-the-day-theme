@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-18 — The glow of inspiration
+# image-of-the-day — 2026-12-19 — A black and white winter
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)
+# Image: Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)
 
 mode = "dark"
 
-accent = "#718ada"
-selection = "#1e1d28"
-muted = "#6a6a71"
+accent = "#9a7672"
+selection = "#211d21"
+muted = "#6e686f"
 
 # Backgrounds
-background = "#050410"
-dark_background = "#04030c"
-darker_background = "#030209"
-lighter_background = "#1e1d28"
+background = "#080408"
+dark_background = "#060306"
+darker_background = "#040204"
+lighter_background = "#211d21"
 
 # Foregrounds
-foreground = "#eeebd7"
-dark_foreground = "#7a7874"
-light_foreground = "#cbc8b9"
-bright_foreground = "#eeebd7"
+foreground = "#f1e8de"
+dark_foreground = "#7c7673"
+light_foreground = "#cec6be"
+bright_foreground = "#f1e8de"
 
 # Normal colors
-red = "#c96c50"
-yellow = "#ffdc03"
-orange = "#d1836b"
-green = "#fcdf72"
-cyan = "#86a1f2"
-blue = "#718ada"
-magenta = "#8770cc"
-brown = "#804f40"
+red = "#aa907d"
+yellow = "#ffecc6"
+orange = "#b7a191"
+green = "#d1c09d"
+cyan = "#e2daaa"
+blue = "#9a7672"
+magenta = "#cba191"
+brown = "#706157"
 
 # Bright colors
-bright_red = "#f78f69"
-bright_yellow = "#ffe705"
-bright_green = "#ffea05"
-bright_cyan = "#aac4ff"
-bright_blue = "#95adff"
-bright_magenta = "#af90ff"
+bright_red = "#c4a48c"
+bright_yellow = "#ffedbe"
+bright_green = "#ebd6a9"
+bright_cyan = "#fbf1b6"
+bright_blue = "#b58883"
+bright_magenta = "#e9b3a0"
