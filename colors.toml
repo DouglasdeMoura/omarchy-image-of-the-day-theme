@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-19 — A black and white winter
+# image-of-the-day — 2026-12-20 — Warming up the polar night
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)
+# Image: Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)
 
 mode = "dark"
 
-accent = "#9a7672"
-selection = "#211d21"
-muted = "#6e686f"
+accent = "#5384c2"
+selection = "#1a2023"
+muted = "#646d6f"
 
 # Backgrounds
-background = "#080408"
-dark_background = "#060306"
-darker_background = "#040204"
-lighter_background = "#211d21"
+background = "#00070a"
+dark_background = "#000508"
+darker_background = "#000406"
+lighter_background = "#1a2022"
 
 # Foregrounds
-foreground = "#f1e8de"
-dark_foreground = "#7c7673"
-light_foreground = "#cec6be"
-bright_foreground = "#f1e8de"
+foreground = "#deeab9"
+dark_foreground = "#6f7862"
+light_foreground = "#bdc89f"
+bright_foreground = "#deeab9"
 
 # Normal colors
-red = "#aa907d"
-yellow = "#ffecc6"
-orange = "#b7a191"
-green = "#d1c09d"
-cyan = "#e2daaa"
-blue = "#9a7672"
-magenta = "#cba191"
-brown = "#706157"
+red = "#ea7616"
+yellow = "#b8ee71"
+orange = "#ea8c3d"
+green = "#26b500"
+cyan = "#408c91"
+blue = "#5384c2"
+magenta = "#cd6400"
+brown = "#905423"
 
 # Bright colors
-bright_red = "#c4a48c"
-bright_yellow = "#ffedbe"
-bright_green = "#ebd6a9"
-bright_cyan = "#fbf1b6"
-bright_blue = "#b58883"
-bright_magenta = "#e9b3a0"
+bright_red = "#ff9916"
+bright_yellow = "#b7ff05"
+bright_green = "#3fe100"
+bright_cyan = "#5fb1b6"
+bright_blue = "#74a7f6"
+bright_magenta = "#fc8700"
