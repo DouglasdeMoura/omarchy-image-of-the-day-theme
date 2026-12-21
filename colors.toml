@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-20 — Warming up the polar night
+# image-of-the-day — 2026-12-21 — Golden light on the longest night
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)
+# Image: The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)
 
 mode = "dark"
 
-accent = "#5384c2"
-selection = "#1a2023"
-muted = "#646d6f"
+accent = "#6881b3"
+selection = "#201b2d"
+muted = "#6c6a71"
 
 # Backgrounds
-background = "#00070a"
-dark_background = "#000508"
-darker_background = "#000406"
-lighter_background = "#1a2022"
+background = "#070216"
+dark_background = "#050210"
+darker_background = "#04010c"
+lighter_background = "#201b2d"
 
 # Foregrounds
-foreground = "#deeab9"
-dark_foreground = "#6f7862"
-light_foreground = "#bdc89f"
-bright_foreground = "#deeab9"
+foreground = "#e7e7e6"
+dark_foreground = "#77747e"
+light_foreground = "#c5c5c7"
+bright_foreground = "#e7e7e6"
 
 # Normal colors
-red = "#ea7616"
-yellow = "#b8ee71"
-orange = "#ea8c3d"
-green = "#26b500"
-cyan = "#408c91"
-blue = "#5384c2"
-magenta = "#cd6400"
-brown = "#905423"
+red = "#a66b60"
+yellow = "#ffe3a5"
+orange = "#b48278"
+green = "#efcf98"
+cyan = "#83add7"
+blue = "#6881b3"
+magenta = "#7e74ae"
+brown = "#77554e"
 
 # Bright colors
-bright_red = "#ff9916"
-bright_yellow = "#b7ff05"
-bright_green = "#3fe100"
-bright_cyan = "#5fb1b6"
-bright_blue = "#74a7f6"
-bright_magenta = "#fc8700"
+bright_red = "#d08d7f"
+bright_yellow = "#ffe87a"
+bright_green = "#ffd977"
+bright_cyan = "#a5d2ff"
+bright_blue = "#8ba4e3"
+bright_magenta = "#a396df"
