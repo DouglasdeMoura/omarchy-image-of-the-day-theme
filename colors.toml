@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-21 — Golden light on the longest night
+# image-of-the-day — 2026-12-22 — A nub of holiday magic
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)
+# Image: Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)
 
 mode = "dark"
 
-accent = "#6881b3"
-selection = "#201b2d"
-muted = "#6c6a71"
+accent = "#7f76b7"
+selection = "#1a1a1a"
+muted = "#5d6167"
 
 # Backgrounds
-background = "#070216"
-dark_background = "#050210"
-darker_background = "#04010c"
-lighter_background = "#201b2d"
+background = "#000001"
+dark_background = "#000001"
+darker_background = "#000001"
+lighter_background = "#1a1a1a"
 
 # Foregrounds
-foreground = "#e7e7e6"
-dark_foreground = "#77747e"
-light_foreground = "#c5c5c7"
-bright_foreground = "#e7e7e6"
+foreground = "#f6e8e4"
+dark_foreground = "#7b7472"
+light_foreground = "#d1c5c2"
+bright_foreground = "#f6e8e4"
 
 # Normal colors
-red = "#a66b60"
-yellow = "#ffe3a5"
-orange = "#b48278"
-green = "#efcf98"
-cyan = "#83add7"
-blue = "#6881b3"
-magenta = "#7e74ae"
-brown = "#77554e"
+red = "#ae84b7"
+yellow = "#ffd1ff"
+orange = "#ba97c2"
+green = "#96c5ff"
+cyan = "#bad4ff"
+blue = "#7f76b7"
+magenta = "#bd99e7"
+brown = "#715b76"
 
 # Bright colors
-bright_red = "#d08d7f"
-bright_yellow = "#ffe87a"
-bright_green = "#ffd977"
-bright_cyan = "#a5d2ff"
-bright_blue = "#8ba4e3"
-bright_magenta = "#a396df"
+bright_red = "#ca95d4"
+bright_yellow = "#ffcaff"
+bright_green = "#9edbff"
+bright_cyan = "#c9e8ff"
+bright_blue = "#9489d8"
+bright_magenta = "#d7aaff"
