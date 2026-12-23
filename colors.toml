@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-22 — A nub of holiday magic
+# image-of-the-day — 2026-12-23 — Wrapped in lights
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)
+# Image: The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)
 
 mode = "dark"
 
-accent = "#7f76b7"
-selection = "#1a1a1a"
-muted = "#5d6167"
+accent = "#647abe"
+selection = "#211d1b"
+muted = "#6e6963"
 
 # Backgrounds
-background = "#000001"
-dark_background = "#000001"
-darker_background = "#000001"
-lighter_background = "#1a1a1a"
+background = "#080402"
+dark_background = "#060302"
+darker_background = "#040201"
+lighter_background = "#211d1b"
 
 # Foregrounds
-foreground = "#f6e8e4"
-dark_foreground = "#7b7472"
-light_foreground = "#d1c5c2"
-bright_foreground = "#f6e8e4"
+foreground = "#cacecf"
+dark_foreground = "#696968"
+light_foreground = "#adb0b0"
+bright_foreground = "#cacecf"
 
 # Normal colors
-red = "#ae84b7"
-yellow = "#ffd1ff"
-orange = "#ba97c2"
-green = "#96c5ff"
-cyan = "#bad4ff"
-blue = "#7f76b7"
-magenta = "#bd99e7"
-brown = "#715b76"
+red = "#bb5d4b"
+yellow = "#917732"
+orange = "#c57667"
+green = "#9d7d0c"
+cyan = "#677dc1"
+blue = "#647abe"
+magenta = "#b46883"
+brown = "#844d42"
 
 # Bright colors
-bright_red = "#ca95d4"
-bright_yellow = "#ffcaff"
-bright_green = "#9edbff"
-bright_cyan = "#c9e8ff"
-bright_blue = "#9489d8"
-bright_magenta = "#d7aaff"
+bright_red = "#ea7f65"
+bright_yellow = "#b89c3e"
+bright_green = "#c5a200"
+bright_cyan = "#8aa0f5"
+bright_blue = "#879df2"
+bright_magenta = "#e089aa"
