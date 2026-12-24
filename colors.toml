@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-23 — Wrapped in lights
+# image-of-the-day — 2026-12-24 — 'Twas the night before Christmas
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)
+# Image: Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)
 
 mode = "dark"
 
-accent = "#647abe"
-selection = "#211d1b"
-muted = "#6e6963"
+accent = "#ba6d67"
+selection = "#30231c"
+muted = "#706a65"
 
 # Backgrounds
-background = "#080402"
-dark_background = "#060302"
-darker_background = "#040201"
-lighter_background = "#211d1b"
+background = "#190b03"
+dark_background = "#130802"
+darker_background = "#0e0602"
+lighter_background = "#30231c"
 
 # Foregrounds
-foreground = "#cacecf"
-dark_foreground = "#696968"
-light_foreground = "#adb0b0"
-bright_foreground = "#cacecf"
+foreground = "#e9e9e9"
+dark_foreground = "#817a76"
+light_foreground = "#cac8c6"
+bright_foreground = "#e9e9e9"
 
 # Normal colors
-red = "#bb5d4b"
-yellow = "#917732"
-orange = "#c57667"
-green = "#9d7d0c"
-cyan = "#677dc1"
-blue = "#647abe"
-magenta = "#b46883"
-brown = "#844d42"
+red = "#c58d65"
+yellow = "#ffeb91"
+orange = "#ce9f7d"
+green = "#e8c273"
+cyan = "#f4e06d"
+blue = "#ba6d67"
+magenta = "#f09778"
+brown = "#7e604b"
 
 # Bright colors
-bright_red = "#ea7f65"
-bright_yellow = "#b89c3e"
-bright_green = "#c5a200"
-bright_cyan = "#8aa0f5"
-bright_blue = "#879df2"
-bright_magenta = "#e089aa"
+bright_red = "#e59f6b"
+bright_yellow = "#ffe46c"
+bright_green = "#ffd66a"
+bright_cyan = "#fff35d"
+bright_blue = "#d97d76"
+bright_magenta = "#ffa57c"
