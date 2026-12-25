@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-24 — 'Twas the night before Christmas
+# image-of-the-day — 2026-12-25 — Happy holidays!
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)
+# Image: Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)
 
-mode = "dark"
+mode = "light"
 
-accent = "#ba6d67"
-selection = "#30231c"
-muted = "#706a65"
+accent = "#55617b"
+selection = "#c0cad5"
+muted = "#787c81"
 
 # Backgrounds
-background = "#190b03"
-dark_background = "#130802"
-darker_background = "#0e0602"
-lighter_background = "#30231c"
+background = "#e2eefa"
+dark_background = "#d7e2ee"
+darker_background = "#b9c3cd"
+lighter_background = "#d0dbe6"
 
 # Foregrounds
-foreground = "#e9e9e9"
-dark_foreground = "#817a76"
-light_foreground = "#cac8c6"
-bright_foreground = "#e9e9e9"
+foreground = "#242323"
+dark_foreground = "#83888e"
+light_foreground = "#373738"
+bright_foreground = "#242323"
 
 # Normal colors
-red = "#c58d65"
-yellow = "#ffeb91"
-orange = "#ce9f7d"
-green = "#e8c273"
-cyan = "#f4e06d"
-blue = "#ba6d67"
-magenta = "#f09778"
-brown = "#7e604b"
+red = "#4f4960"
+yellow = "#000a16"
+orange = "#696477"
+green = "#092b3a"
+cyan = "#00172f"
+blue = "#55617b"
+magenta = "#353755"
+brown = "#3e3b46"
 
 # Bright colors
-bright_red = "#e59f6b"
-bright_yellow = "#ffe46c"
-bright_green = "#ffd66a"
-bright_cyan = "#fff35d"
-bright_blue = "#d97d76"
-bright_magenta = "#ffa57c"
+bright_red = "#3d3551"
+bright_yellow = "#001324"
+bright_green = "#001a2c"
+bright_cyan = "#000f2c"
+bright_blue = "#3f4d6b"
+bright_magenta = "#232348"
