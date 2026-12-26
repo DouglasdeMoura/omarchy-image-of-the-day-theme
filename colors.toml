@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-25 — Happy holidays!
+# image-of-the-day — 2026-12-26 — A breath of fresh air
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)
+# Image: Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)
 
-mode = "light"
+mode = "dark"
 
-accent = "#55617b"
-selection = "#c0cad5"
-muted = "#787c81"
+accent = "#6084b1"
+selection = "#1a1e2f"
+muted = "#5a5f64"
 
 # Backgrounds
-background = "#e2eefa"
-dark_background = "#d7e2ee"
-darker_background = "#b9c3cd"
-lighter_background = "#d0dbe6"
+background = "#000518"
+dark_background = "#000412"
+darker_background = "#00030d"
+lighter_background = "#1a1e2f"
 
 # Foregrounds
-foreground = "#242323"
-dark_foreground = "#83888e"
-light_foreground = "#373738"
-bright_foreground = "#242323"
+foreground = "#f6dca5"
+dark_foreground = "#7b705e"
+light_foreground = "#d1bc90"
+bright_foreground = "#f6dca5"
 
 # Normal colors
-red = "#4f4960"
-yellow = "#000a16"
-orange = "#696477"
-green = "#092b3a"
-cyan = "#00172f"
-blue = "#55617b"
-magenta = "#353755"
-brown = "#3e3b46"
+red = "#dfbb8d"
+yellow = "#a6842e"
+orange = "#e4c69f"
+green = "#f1e5a3"
+cyan = "#84add9"
+blue = "#6084b1"
+magenta = "#6c93bf"
+brown = "#8b795f"
 
 # Bright colors
-bright_red = "#3d3551"
-bright_yellow = "#001324"
-bright_green = "#001a2c"
-bright_cyan = "#000f2c"
-bright_blue = "#3f4d6b"
-bright_magenta = "#232348"
+bright_red = "#f9c56f"
+bright_yellow = "#cdaa33"
+bright_green = "#fef07c"
+bright_cyan = "#a6d1ff"
+bright_blue = "#82a7e1"
+bright_magenta = "#8db7ef"
