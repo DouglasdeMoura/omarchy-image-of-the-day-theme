@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-26 — A breath of fresh air
+# image-of-the-day — 2026-12-27 — Where icebergs are born
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)
+# Image: Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)
 
 mode = "dark"
 
-accent = "#6084b1"
-selection = "#1a1e2f"
-muted = "#5a5f64"
+accent = "#6881be"
+selection = "#202139"
+muted = "#65666d"
 
 # Backgrounds
-background = "#000518"
-dark_background = "#000412"
-darker_background = "#00030d"
-lighter_background = "#1a1e2f"
+background = "#070823"
+dark_background = "#05061a"
+darker_background = "#040413"
+lighter_background = "#202139"
 
 # Foregrounds
-foreground = "#f6dca5"
-dark_foreground = "#7b705e"
-light_foreground = "#d1bc90"
-bright_foreground = "#f6dca5"
+foreground = "#b8f0b6"
+dark_foreground = "#607c6c"
+light_foreground = "#9dcda0"
+bright_foreground = "#b8f0b6"
 
 # Normal colors
-red = "#dfbb8d"
-yellow = "#a6842e"
-orange = "#e4c69f"
-green = "#f1e5a3"
-cyan = "#84add9"
-blue = "#6084b1"
-magenta = "#6c93bf"
-brown = "#8b795f"
+red = "#9f8dc9"
+yellow = "#8cffff"
+orange = "#ae9fd1"
+green = "#79d1ff"
+cyan = "#8fe3ff"
+blue = "#6881be"
+magenta = "#a4a7f6"
+brown = "#69607f"
 
 # Bright colors
-bright_red = "#f9c56f"
-bright_yellow = "#cdaa33"
-bright_green = "#fef07c"
-bright_cyan = "#a6d1ff"
-bright_blue = "#82a7e1"
-bright_magenta = "#8db7ef"
+bright_red = "#b6a0e9"
+bright_yellow = "#60ffff"
+bright_green = "#71eaff"
+bright_cyan = "#90faff"
+bright_blue = "#7696e0"
+bright_magenta = "#b7baff"
