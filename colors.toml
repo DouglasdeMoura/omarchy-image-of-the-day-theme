@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-28 — Carved in sandstone
+# image-of-the-day — 2026-12-29 — A taste of the Chocolate Hills
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)
+# Image: Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)
 
 mode = "dark"
 
-accent = "#ba6d6c"
-selection = "#33231e"
-muted = "#726b67"
+accent = "#57935f"
+selection = "#1d231a"
+muted = "#5f625b"
 
 # Backgrounds
-background = "#1c0a05"
-dark_background = "#150804"
-darker_background = "#0f0603"
-lighter_background = "#33221e"
+background = "#040a00"
+dark_background = "#030800"
+darker_background = "#020600"
+lighter_background = "#1d221a"
 
 # Foregrounds
-foreground = "#fefbf3"
-dark_foreground = "#8d827c"
-light_foreground = "#dcd7cf"
-bright_foreground = "#fefbf3"
+foreground = "#e8d5b2"
+dark_foreground = "#767059"
+light_foreground = "#c6b797"
+bright_foreground = "#e8d5b2"
 
 # Normal colors
-red = "#c68c68"
-yellow = "#ffe893"
-orange = "#cf9e7f"
-green = "#ecc074"
-cyan = "#fbdd6c"
-blue = "#ba6d6c"
-magenta = "#f1977e"
-brown = "#7f5f4c"
+red = "#b09455"
+yellow = "#fbf992"
+orange = "#bca46f"
+green = "#c3cc7a"
+cyan = "#bfed89"
+blue = "#57935f"
+magenta = "#dda054"
+brown = "#736443"
 
 # Bright colors
-bright_red = "#e79d6f"
-bright_yellow = "#ffe16f"
-bright_green = "#ffd46c"
-bright_cyan = "#ffef5a"
-bright_blue = "#d97c7c"
-bright_magenta = "#ffa484"
+bright_red = "#cba958"
+bright_yellow = "#fdf972"
+bright_green = "#d8e576"
+bright_cyan = "#d0ff8a"
+bright_blue = "#61ab6c"
+bright_magenta = "#ffb249"
