@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-27 — Where icebergs are born
+# image-of-the-day — 2026-12-28 — Carved in sandstone
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)
+# Image: Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)
 
 mode = "dark"
 
-accent = "#6881be"
-selection = "#202139"
-muted = "#65666d"
+accent = "#ba6d6c"
+selection = "#33231e"
+muted = "#726b67"
 
 # Backgrounds
-background = "#070823"
-dark_background = "#05061a"
-darker_background = "#040413"
-lighter_background = "#202139"
+background = "#1c0a05"
+dark_background = "#150804"
+darker_background = "#0f0603"
+lighter_background = "#33221e"
 
 # Foregrounds
-foreground = "#b8f0b6"
-dark_foreground = "#607c6c"
-light_foreground = "#9dcda0"
-bright_foreground = "#b8f0b6"
+foreground = "#fefbf3"
+dark_foreground = "#8d827c"
+light_foreground = "#dcd7cf"
+bright_foreground = "#fefbf3"
 
 # Normal colors
-red = "#9f8dc9"
-yellow = "#8cffff"
-orange = "#ae9fd1"
-green = "#79d1ff"
-cyan = "#8fe3ff"
-blue = "#6881be"
-magenta = "#a4a7f6"
-brown = "#69607f"
+red = "#c68c68"
+yellow = "#ffe893"
+orange = "#cf9e7f"
+green = "#ecc074"
+cyan = "#fbdd6c"
+blue = "#ba6d6c"
+magenta = "#f1977e"
+brown = "#7f5f4c"
 
 # Bright colors
-bright_red = "#b6a0e9"
-bright_yellow = "#60ffff"
-bright_green = "#71eaff"
-bright_cyan = "#90faff"
-bright_blue = "#7696e0"
-bright_magenta = "#b7baff"
+bright_red = "#e79d6f"
+bright_yellow = "#ffe16f"
+bright_green = "#ffd46c"
+bright_cyan = "#ffef5a"
+bright_blue = "#d97c7c"
+bright_magenta = "#ffa484"
