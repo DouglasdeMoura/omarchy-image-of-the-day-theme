@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-29 — A taste of the Chocolate Hills
+# image-of-the-day — 2026-12-30 — A fortress in the sky
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)
+# Image: Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)
 
 mode = "dark"
 
-accent = "#57935f"
-selection = "#1d231a"
-muted = "#5f625b"
+accent = "#94a8d4"
+selection = "#1f1b2e"
+muted = "#6a6a71"
 
 # Backgrounds
-background = "#040a00"
-dark_background = "#030800"
-darker_background = "#020600"
-lighter_background = "#1d221a"
+background = "#060217"
+dark_background = "#040211"
+darker_background = "#03010d"
+lighter_background = "#1f1b2e"
 
 # Foregrounds
-foreground = "#e8d5b2"
-dark_foreground = "#767059"
-light_foreground = "#c6b797"
-bright_foreground = "#e8d5b2"
+foreground = "#d9e0f3"
+dark_foreground = "#707185"
+light_foreground = "#b9bfd2"
+bright_foreground = "#d9e0f3"
 
 # Normal colors
-red = "#b09455"
-yellow = "#fbf992"
-orange = "#bca46f"
-green = "#c3cc7a"
-cyan = "#bfed89"
-blue = "#57935f"
-magenta = "#dda054"
-brown = "#736443"
+red = "#ea9a8d"
+yellow = "#f9a8ad"
+orange = "#edaa9f"
+green = "#a26c6f"
+cyan = "#c0d4ff"
+blue = "#94a8d4"
+magenta = "#a481ab"
+brown = "#91665f"
 
 # Bright colors
-bright_red = "#cba958"
-bright_yellow = "#fdf972"
-bright_green = "#d8e576"
-bright_cyan = "#d0ff8a"
-bright_blue = "#61ab6c"
-bright_magenta = "#ffb249"
+bright_red = "#ffb7a7"
+bright_yellow = "#ffa7b2"
+bright_green = "#cc8f91"
+bright_cyan = "#c3ddff"
+bright_blue = "#b9cdff"
+bright_magenta = "#cda4d9"
