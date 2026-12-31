@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-30 — A fortress in the sky
+# image-of-the-day — 2026-12-31 — Goodbye 2026!
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)
+# Image: Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)
 
 mode = "dark"
 
-accent = "#94a8d4"
-selection = "#1f1b2e"
-muted = "#6a6a71"
+accent = "#b16d8e"
+selection = "#302320"
+muted = "#716866"
 
 # Backgrounds
-background = "#060217"
-dark_background = "#040211"
-darker_background = "#03010d"
-lighter_background = "#1f1b2e"
+background = "#190a07"
+dark_background = "#130805"
+darker_background = "#0e0604"
+lighter_background = "#302220"
 
 # Foregrounds
-foreground = "#d9e0f3"
-dark_foreground = "#707185"
-light_foreground = "#b9bfd2"
-bright_foreground = "#d9e0f3"
+foreground = "#f2e0e7"
+dark_foreground = "#867577"
+light_foreground = "#d1c0c5"
+bright_foreground = "#f2e0e7"
 
 # Normal colors
-red = "#ea9a8d"
-yellow = "#f9a8ad"
-orange = "#edaa9f"
-green = "#a26c6f"
-cyan = "#c0d4ff"
-blue = "#94a8d4"
-magenta = "#a481ab"
-brown = "#91665f"
+red = "#cb8785"
+yellow = "#ffdbb6"
+orange = "#d39a98"
+green = "#feb58c"
+cyan = "#ffcc7e"
+blue = "#b16d8e"
+magenta = "#ee93a8"
+brown = "#805c5b"
 
 # Bright colors
-bright_red = "#ffb7a7"
-bright_yellow = "#ffa7b2"
-bright_green = "#cc8f91"
-bright_cyan = "#c3ddff"
-bright_blue = "#b9cdff"
-bright_magenta = "#cda4d9"
+bright_red = "#eb9794"
+bright_yellow = "#ffd1a1"
+bright_green = "#ffc58e"
+bright_cyan = "#ffda76"
+bright_blue = "#cf7da4"
+bright_magenta = "#ffa0bb"
