@@ -129,6 +129,7 @@ the copyright, and images are removed on request.
 | Date | Image | Credit |
 | Date | Image | Credit |
 | Date | Image | Credit |
+| Date | Image | Credit |
 | 2026-09-02 | Painted along the shore | [Traditional beach huts, Southwold, Suffolk Heritage Coast, England (© stevendocwra/Getty Images)](https://www.bing.com/search?q=Southwold+Suffolk&form=hpcapt&filters=HpDate%3a%2220260902_0700%22) |
 | 2026-09-03 | An act of wilderness | [Coyote Buttes, Vermilion Cliffs National Monument, Arizona (© James Hager/Getty Images)](https://www.bing.com/search?q=Wilderness+Act+of+1964&form=hpcapt&filters=HpDate%3a%2220260903_0700%22) |
 | 2026-09-04 | Red and white on the horizon | [Westerheversand Lighthouse in Westerhever, Schleswig-Holstein, Germany (© bluejayphoto/Getty Images)](https://www.bing.com/search?q=Westerheversand+Lighthouse&form=hpcapt&filters=HpDate%3a%2220260904_0700%22) |
@@ -250,3 +251,4 @@ the copyright, and images are removed on request.
 | 2026-12-29 | A taste of the Chocolate Hills | [Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)](https://www.bing.com/search?q=Chocolate+Hills%2c+Bohol%2c+Philippines&form=hpcapt&filters=HpDate%3a%2220261229_0800%22) |
 | 2026-12-30 | A fortress in the sky | [Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://www.bing.com/search?q=Rocca+Calascio+castle%2c+L%27Aquila%2c+Abruzzo&form=hpcapt&filters=HpDate%3a%2220261230_0800%22) |
 | 2026-12-31 | Goodbye 2026! | [Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261231_0800%22) |
+| 2027-01-01 | New Year naps | [Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](https://www.bing.com/search?q=New+Year%27s+Day&form=hpcapt&filters=HpDate%3a%2220270101_0800%22) |

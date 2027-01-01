@@ -1,39 +1,39 @@
-# image-of-the-day — 2026-12-31 — Goodbye 2026!
+# image-of-the-day — 2027-01-01 — New Year naps
 # Generated daily by GitHub Actions from Bing's image of the day. Do not edit.
-# Image: Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)
+# Image: Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)
 
 mode = "dark"
 
-accent = "#b16d8e"
-selection = "#302320"
-muted = "#716866"
+accent = "#57935e"
+selection = "#23231d"
+muted = "#65655d"
 
 # Backgrounds
-background = "#190a07"
-dark_background = "#130805"
-darker_background = "#0e0604"
-lighter_background = "#302220"
+background = "#0b0a04"
+dark_background = "#080803"
+darker_background = "#060602"
+lighter_background = "#23221d"
 
 # Foregrounds
-foreground = "#f2e0e7"
-dark_foreground = "#867577"
-light_foreground = "#d1c0c5"
-bright_foreground = "#f2e0e7"
+foreground = "#f5fbff"
+dark_foreground = "#808282"
+light_foreground = "#d2d7d9"
+bright_foreground = "#f5fbff"
 
 # Normal colors
-red = "#cb8785"
-yellow = "#ffdbb6"
-orange = "#d39a98"
-green = "#feb58c"
-cyan = "#ffcc7e"
-blue = "#b16d8e"
-magenta = "#ee93a8"
-brown = "#805c5b"
+red = "#b09455"
+yellow = "#fbf892"
+orange = "#bca46f"
+green = "#c3cc7a"
+cyan = "#c0ed89"
+blue = "#57935e"
+magenta = "#dda054"
+brown = "#736443"
 
 # Bright colors
-bright_red = "#eb9794"
-bright_yellow = "#ffd1a1"
-bright_green = "#ffc58e"
-bright_cyan = "#ffda76"
-bright_blue = "#cf7da4"
-bright_magenta = "#ffa0bb"
+bright_red = "#cba858"
+bright_yellow = "#fef972"
+bright_green = "#d9e575"
+bright_cyan = "#d1ff8a"
+bright_blue = "#62ab6b"
+bright_magenta = "#ffb14a"
